@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Saksham Gupta — Resume</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Calibri, 'Segoe UI', Arial, sans-serif;
+      font-size: 9.8pt;
+      line-height: 1.28;
+      color: #111;
+      background: #e8e8e8;
+      padding: 24px;
+    }
+    .page {
+      max-width: 8.5in;
+      margin: 0 auto;
+      background: #fff;
+      padding: 0.45in 0.5in;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.12);
+    }
+    h1 {
+      font-size: 18pt;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      text-align: center;
+      text-transform: uppercase;
+      margin-bottom: 1px;
+    }
+    .headline {
+      text-align: center;
+      font-size: 9.5pt;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .contact {
+      text-align: center;
+      font-size: 8.7pt;
+      color: #333;
+      margin-bottom: 8px;
+      line-height: 1.45;
+    }
+    .contact a { color: #0b57d0; text-decoration: none; }
+    .section { margin-top: 8px; }
+    .section-title {
+      font-size: 10pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      border-bottom: 1.4px solid #222;
+      padding-bottom: 1px;
+      margin-bottom: 4px;
+    }
+    .summary { font-size: 9.5pt; text-align: justify; }
+    .job { margin-bottom: 6px; }
+    .job-header, .role-line, .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .company, .edu-school, .proj-name { font-weight: 700; }
+    .company { font-size: 10pt; }
+    .dates { font-size: 9pt; white-space: nowrap; font-weight: 600; }
+    .role-line { font-size: 9pt; font-style: italic; margin-bottom: 2px; }
+    ul { margin: 0 0 0 14px; }
+    li { margin-bottom: 1px; }
+    .skills p { margin-bottom: 1px; font-size: 9.4pt; }
+    .skills strong { font-weight: 700; }
+    .proj { margin-bottom: 4px; }
+    .edu-meta { font-size: 9pt; }
+    .toolbar {
+      max-width: 8.5in;
+      margin: 0 auto 16px;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .toolbar a, .toolbar button {
+      font-family: inherit;
+      font-size: 13px;
+      padding: 8px 16px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      background: #fff;
+      cursor: pointer;
+      text-decoration: none;
+      color: #111;
+    }
+    .toolbar .primary {
+      background: #1a1a2e;
+      color: #fff;
+      border-color: #1a1a2e;
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .page { box-shadow: none; padding: 0; max-width: none; }
+      .toolbar { display: none !important; }
+      a { color: #111 !important; text-decoration: none; }
+      @page { margin: 0.35in; size: letter; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a class="primary" href="Saksham_Gupta_Resume.pdf" download>Download PDF</a>
+    <button onclick="window.print()">Print</button>
+    <a href="index.html">Back to Portfolio</a>
+  </div>
+
+  <div class="page">
+    <h1>Saksham Gupta</h1>
+    <div class="headline">Software Engineer — Java — Spring Boot — Generative AI — Full-Stack (Angular)</div>
+    <div class="contact">
+      +91-9319516695 &nbsp;|&nbsp;
+      <a href="mailto:saksham0071@gmail.com">saksham0071@gmail.com</a> &nbsp;|&nbsp;
+      <a href="https://linkedin.com/in/saksham0310">LinkedIn</a> &nbsp;|&nbsp;
+      <a href="https://github.com/saksham0310">GitHub</a> &nbsp;|&nbsp;
+      <a href="https://portfolio-beta-ebon-67.vercel.app/#projects">Portfolio</a>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Summary</div>
+      <p class="summary">
+        Software Engineer with 3+ years of experience developing Java/Spring Boot microservices, secure REST APIs, and production
+        Generative AI solutions. Hands-on experience with LangChain, RAG pipelines, LLM agents, tool use, OpenAI API, MongoDB,
+        PostgreSQL, Angular, Docker, and AWS. Delivered 50+ APIs, 5+ production AI use cases, and workflow automations that reduced
+        manual effort by 40%.
+      </p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Experience</div>
+      <div class="job">
+        <div class="job-header">
+          <span class="company">CharmAI Technologies Pvt. Ltd.</span>
+          <span class="dates">Mar 2025 – Dec 2026</span>
+        </div>
+        <div class="role-line">
+          <span>Software Development Engineer — Java, Generative AI &amp; Full-Stack</span>
+          <span>Delhi, India</span>
+        </div>
+        <ul>
+          <li>Architected and deployed 5+ production Generative AI use cases using LangChain, including RAG pipelines, LLM agents, tool use, and memory, integrated with Java/Spring Boot backends.</li>
+          <li>Designed and developed 50+ scalable REST APIs using Java and Spring Boot, backed by MongoDB and PostgreSQL, and integrated AI capabilities into existing full-stack applications.</li>
+          <li>Built and shipped 10+ Angular components for AI-driven features and user workflows, integrating frontend experiences with backend REST APIs.</li>
+          <li>Automated business workflows using n8n, webhooks, and API integrations, reducing manual effort by 40%.</li>
+          <li>Containerized 8+ services with Docker and deployed backend and AI workloads on AWS EC2 and S3, improving production scalability and reliability.</li>
+          <li>Worked in an Agile team of 10 across 35+ sprints, using JIRA and Git/GitLab for planning, collaboration, and version control.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-header">
+          <span class="company">Misemind Technologies Pvt. Ltd.</span>
+          <span class="dates">Oct 2023 – Feb 2025</span>
+        </div>
+        <div class="role-line">
+          <span>Software Development Engineer — Java Full-Stack</span>
+          <span>Delhi, India</span>
+        </div>
+        <ul>
+          <li>Developed microservices and RESTful APIs with Java/Spring Boot; implemented Keycloak authentication and authorization supporting 500+ users.</li>
+          <li>Optimized PostgreSQL, SQL Server, and MongoDB queries and improved Angular performance through lazy loading and asset optimization, achieving 25% faster load times.</li>
+          <li>Developed and enhanced 12+ Angular modules, including forms, data tables, and role-based views integrated with secured Spring Boot APIs.</li>
+          <li>Streamlined Docker-based deployments on AWS, reducing deployment downtime by 15%.</li>
+          <li>Delivered 12+ production features across 6+ Agile sprints; contributed to code reviews, technical documentation, and onboarding of new developers.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section skills">
+      <div class="section-title">Technical Skills</div>
+      <p><strong>Programming &amp; Backend:</strong> Java, Spring Boot, Microservices, REST APIs, JWT, Keycloak</p>
+      <p><strong>Generative AI:</strong> LangChain, RAG Pipelines, LLM Agents, Tool Use, OpenAI API, Prompt Engineering</p>
+      <p><strong>Frontend:</strong> Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap</p>
+      <p><strong>Databases:</strong> PostgreSQL, MongoDB, SQL Server</p>
+      <p><strong>Cloud &amp; DevOps:</strong> Docker, AWS EC2, AWS S3, Git, GitHub, GitLab, Swagger, Postman, JIRA</p>
+      <p><strong>Additional Technologies:</strong> Node.js, NestJS, Express, n8n, Webhooks, SendGrid, Brevo</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Projects</div>
+      <div class="proj">
+        <span class="proj-name">Seasoned Salads (Freelance)</span> | Java, Spring Boot, Angular, MongoDB, JWT |
+        <a href="https://seasonedsalads.in">seasonedsalads.in</a>
+        <ul>
+          <li>Built and maintained a production full-stack food subscription platform serving 100+ active subscribers, implementing plan selection, checkout, coupon validation, and JWT authentication with a Spring Boot REST backend.</li>
+          <li>Developed an admin dashboard with live KPIs and order management to support operational workflows.</li>
+        </ul>
+      </div>
+      <div class="proj">
+        <span class="proj-name">AI Insurance Chatbot</span> | Java, Spring Boot, LangChain, OpenAI, MongoDB
+        <ul>
+          <li>Developed a conversational AI assistant supporting 10+ insurance policy types, using a Spring Boot backend, LangChain agents, OpenAI, and MongoDB for policy management, plan retrieval, and intent-based responses.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Education</div>
+      <div class="edu-row">
+        <div>
+          <div class="edu-school">ABES Engineering College</div>
+          <div class="edu-meta">Bachelor of Technology in Computer Science Engineering · Uttar Pradesh, India</div>
+        </div>
+        <span class="dates">2021 – 2024</span>
+      </div>
+      <div class="edu-row" style="margin-top:4px">
+        <div>
+          <div class="edu-school">Prabhu Dayal Memorial University</div>
+          <div class="edu-meta">Diploma in Computer Science · Haryana, India</div>
+        </div>
+        <span class="dates">2018 – 2021</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Achievements &amp; Certifications</div>
+      <ul>
+        <li>Solved 500+ coding challenges, including 300+ on LeetCode, with focus on Data Structures and Algorithms.</li>
+        <li>AWS Academy Certifications: Cloud Foundations and Cloud Architecture.</li>
+        <li>HackerRank: 4-Star Java, 3-Star Problem Solving, and SQL certification.</li>
+        <li>Coding Ninjas: Certificate of Excellence in Data Structures in Java and Core Java.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
